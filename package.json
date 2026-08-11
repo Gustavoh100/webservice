@@ -1,0 +1,28 @@
+{
+  "name": "webservice",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Gustavoh100/webservice#readme",
+  "bugs": {
+    "url": "https://github.com/Gustavoh100/webservice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gustavoh100/webservice.git"
+  },
+  "license": "ISC",
+  "author": "Gustavo Cabral",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  }
+}
